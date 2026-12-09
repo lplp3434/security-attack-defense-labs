@@ -1,0 +1,26 @@
+# Captures and lab artifacts that may contain sensitive data
+*.pcap
+*.pcapng
+*.cap
+*.ova
+*.vmdk
+
+# Passwords, hashes and wordlists generated during labs
+*.hash
+wordlists/
+passwords*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets and credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+credentials
+credentials.*
