@@ -7,14 +7,14 @@
 
 Summaries of hands-on labs and research papers from CS-5713, a course on penetration-testing methodology and defensive countermeasures. The goal of this repository is to show how I approach security testing: scoping, reconnaissance, vulnerability assessment, analysis, and **defensive recommendations**.
 
-> **Publication policy:** Lab write-ups in this repository must **not** contain exploit code, payloads, or step-by-step attack procedures that could be used against third-party systems. All lab activity was performed only within the course's authorized lab environment. Write-ups describe objectives, tools at a high level, observations, and mitigations. Do not upload instructor lab solutions, course slides, or CTF flags.
+> **Publication policy:** Lab write-ups in this repository must **not** contain exploit code, payloads, or step-by-step attack procedures that could be used against third-party systems. All lab activity was performed only within the course's authorized lab environment. Write-ups describe objectives, tools at a high level, observations, and mitigations. Instructor lab solutions, course slides, and CTF flags are not included.
 
 ## Planned contents
 
 | Folder | What goes here |
 |---|---|
 | `writeups/` | Sanitized lab summaries (objective, environment, high-level method, findings, defensive takeaways) |
-| `research-papers/` | Research-week papers, if you choose to share them |
+| `research-papers/` | Research-week papers |
 
 Course topics and labs (from the course schedule):
 
@@ -31,8 +31,6 @@ Course topics and labs (from the course schedule):
 | Final assignment | Capture-the-flag (CTF) exercise |
 
 Research weeks: user authentication (biometrics and passwords), user privacy on the web, and jailbreak attacks and defenses against large language models.
-
-<!-- TODO(Pedro): choose which labs and research papers to publish. Suggested: research papers and defensive-focused summaries only. Remove any passwords, hashes, IP addresses outside the lab range, flags, or screenshots showing personal data. -->
 
 ## Write-up template
 
@@ -51,7 +49,7 @@ This repository holds written summaries, not runnable attack tooling. Open the M
 
 ## Results
 
-> **TODO(Pedro):** Add a short summary of outcomes and lessons learned for each published lab. Do not include grades unless you want to.
+> Summaries of outcomes and lessons learned will be added as each lab write-up is published.
 
 ## License
 
